@@ -1,0 +1,16 @@
+1.	dnf update -y
+2.	sudo dnf install java-17-amazon-corretto -y
+3.	java --version
+4.	sudo wget -O /etc/yum.repos.d/jenkins.repo     https://pkg.jenkins.io/redhat-stable/jenkins.repo
+5.	cd /etc/yum.repos.d/
+6.	ls
+7.	cat jenkins.repo
+8.	sudo rpm --import https://pkg.jenkins.io/redhat-stable/jenkins.io-2023.key
+9.	sudo yum upgrade
+10.	sudo yum install jenkins -y
+11.	systemctl status jenkins
+12.	systemctl start jenkins
+13.	systemctl enable jenkins
+14.	systemctl status Jenkins
+
+Start connect via plugins
